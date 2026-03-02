@@ -1,0 +1,41 @@
+import axios from 'axios';
+import Config from 'react-native-config';
+
+// Base URL from environment variables
+
+const BASE_URL = Config.REACT_APP_API_URL || 'http://localhost:5002/api';
+console.log('🚀 ~ BASE_URL:', BASE_URL);
+
+const apiClient = axios.create({
+  baseURL: BASE_URL,
+  timeout: 10000,
+  headers: {
+    'Content-Type': 'application/json',
+  },
+});
+
+apiClient.interceptors.request.use(
+  config => {
+    console.log(`API Request: ${config.method?.toUpperCase()} ${config.url}`);
+    return config;
+  },
+  error => {
+    console.error('API Request Error:', error);
+    return Promise.reject(error);
+  },
+);
+
+apiClient.interceptors.response.use(
+  response => {
+    console.log(`API Response: ${response.status} ${response.config.url}`);
+    return response;
+  },
+  error => {
+    console.error('API Response Error:', error.response?.data || error.message);
+    return Promise.reject(error);
+  },
+);
+
+export {apiClient};
+
+export {BASE_URL};

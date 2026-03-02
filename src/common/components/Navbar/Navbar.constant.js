@@ -1,0 +1,5 @@
+export const NAVBAR_CONSTANTS = {
+  SIDEBAR_WIDTH: 280,
+  ANIMATION_DURATION: 300,
+  OVERLAYOpacity: 0.5,
+};

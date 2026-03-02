@@ -1,0 +1,18 @@
+export const icons = {
+  Advait_logo: require('../assets/images/advait_logo.png'),
+  inquiryIcon: require('../assets/images/inquiry.png'),
+  quotationIcon: require('../assets/images/quotation.png'),
+  salesOrderIcon: require('../assets/images/sales_order.png'),
+  deliveryOrderIcon: require('../assets/images/delivery_order.png'),
+  userProfile: require('../assets/images/user_profile.png'),
+  backButton: require('../assets/images/back_arrow.png'),
+  avtarIcon: require('../assets/images/avtar.png'),
+  logoutIcon: require('../assets/images/logout.png'),
+  closeIcon: require('../assets/images/close.png'),
+  deleteIcon: require('../assets/images/delete.png'),
+  searchIcon: require('../assets/images/searchIcon.png'),
+  close1Icon: require('../assets/images/close1.png'),
+  eyeIcon: require('../assets/images/eye.png'),
+  hideEyeIcon: require('../assets/images/hideEye.png'),
+  shreeGopalLogo: require('../assets/images/shreeGopal.jpg'),
+};

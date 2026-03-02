@@ -1,0 +1,21 @@
+export const constant = {
+    confirm: 'Confirm',
+    cancel: 'Cancel',
+    demo: 'Demo',
+    approve: 'Approve',
+    reject: 'Reject',
+    close: 'Close',
+    enterReasonHere : 'Enter reason here',
+    reason : 'Reason',
+    selectAll : 'Select All',
+    delete : 'Delete',
+    deleteMessage : 'Are you sure want to delete?',
+    NoResultFound : 'No result found.',
+    searchAnything : 'Search anything...',
+    NoData : 'No Data found',
+    remeberMe : 'Remember Me',
+    noPermissions : 'Permissions not granted',
+    updateAvailable: 'Update Available',
+    update : 'Update',
+    UpdateMessage: 'Please update to the latest version for a better experience.'
+}
